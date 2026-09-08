@@ -1,9 +1,11 @@
 # DIKWP MESH Inquiry Kernel
 
-**No-Definition Semantic Field Compiler and Intent-Indexed Invariant Runtime**  
-**DIKWP网状语义无定义解析与意图索引不变量内核**
+Created by Yucong Duan (段玉聪).
 
-This delivery corrects a recurring drift in concept-heavy DIKWP systems: the runtime does **not** define `life`, `consciousness`, `safety`, `civilization`, or any other lexical concept as an observer-free object. A lexical term is quarantined as a **query handle**. The system then investigates practical questions through a co-equal DIKWP semantic mesh.
+No-Definition Semantic Field Compiler and Intent-Indexed Invariant Runtime  
+DIKWP网状语义无定义解析与意图索引不变量内核
+
+This delivery corrects a recurring drift in concept-heavy DIKWP systems: the runtime does not define `life`, `consciousness`, `safety`, `civilization`, or any other lexical concept as an observer-free object. A lexical term is quarantined as a query handle. The system then investigates practical questions through a co-equal DIKWP semantic mesh.
 
 ## Non-negotiable semantics
 
@@ -20,13 +22,13 @@ This delivery corrects a recurring drift in concept-heavy DIKWP systems: the run
 
 The analyzer produces:
 
-1. **Invariant candidates** — relations stable under declared perturbations;
-2. **Perspective branches** — relations sensitive to observer, purpose, context, scale, time, modality, or evidence;
-3. **Irreducible conflicts** — supported oppositions that must not be averaged away;
-4. **Residuals** — unresolved or currently untranslatable content;
-5. **Candidate missing axes** — distinctions not represented by the current semantic coordinates;
-6. **Task-indexed semantic contracts** — allowed and forbidden outputs for the practical task;
-7. **Minimal reversible action tickets** — tests that can discriminate branches without ontological overclaim.
+1. Invariant candidates — relations stable under declared perturbations;
+2. Perspective branches — relations sensitive to observer, purpose, context, scale, time, modality, or evidence;
+3. Irreducible conflicts — supported oppositions that must not be averaged away;
+4. Residuals — unresolved or currently untranslatable content;
+5. Candidate missing axes — distinctions not represented by the current semantic coordinates;
+6. Task-indexed semantic contracts — allowed and forbidden outputs for the practical task;
+7. Minimal reversible action tickets — tests that can discriminate branches without ontological overclaim.
 
 Do not promote an invariant candidate into an observer-free lexical essence.
 
@@ -46,7 +48,7 @@ It should function as:
 - branch/residual-preserving input for PRAXIS;
 - repository semantic-integrity CI for NEXUS FORGE.
 
-It is intentionally **not** another permanent top-level concept repository.
+It is intentionally not another permanent top-level concept repository.
 
 ## Quick start
 
